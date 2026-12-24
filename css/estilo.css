@@ -78,6 +78,9 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 .botao--claro:hover { background: var(--agua); color: var(--verde-hover); border-color: var(--verde-hover); }
 .botao--pequeno { min-height: 44px; padding: 10px 18px; font-size: 1rem; }
 .botao--grande { min-height: 64px; padding: 18px 36px; font-size: 1.25rem; }
+.botao[aria-disabled="true"], .botao[aria-disabled="true"]:hover, .botao[aria-disabled="true"]:active {
+  background: var(--linha); color: #46575A; border-color: var(--linha); cursor: not-allowed; transform: none;
+}
 
 .link-seta { display: inline-flex; align-items: center; gap: 8px; font-family: var(--f-titulo); font-weight: 700; font-size: 1.125rem; text-decoration: none; padding-block: 6px; }
 .link-seta span { transition: transform .2s ease; }
@@ -189,6 +192,18 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 .plano__regra { margin-top: 28px; padding-top: 0; font-weight: 600; }
 .plano .botao { margin-top: 24px; align-self: flex-start; }
 .planos__nota { margin-top: 8px; color: var(--tinta-2); max-width: 46em; }
+
+/* Página de pagamento */
+.pagamento { padding-block: calc(76px + clamp(48px, 6vw, 88px)) var(--secao); }
+.pagamento__whats { margin-left: auto; }
+.pagamento__apoio { margin-top: 20px; max-width: 38em; }
+.pagamento__planos { margin-top: 48px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.pagamento .plano h2 { font-size: var(--t-h3); }
+.pagamento__aviso { margin-top: auto; padding-top: 28px; font-weight: 600; }
+.pagamento .plano .botao { margin-top: 12px; align-self: stretch; white-space: normal; }
+.pagamento__seguro { margin-top: 24px; color: var(--tinta-2); }
+.pagamento__regras { margin-top: clamp(48px, 6vw, 72px); max-width: 44em; }
+.pagamento__regras ul { margin: 20px 0 0; padding-left: 1.2em; display: grid; gap: 12px; }
 
 /* Como funciona */
 .etapas { background: var(--faixa-clara); }
@@ -322,6 +337,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
   .planos__foto { margin-top: 28px; aspect-ratio: 16 / 10; }
   .plano ul { grid-template-columns: 1fr; }
   .plano .botao { align-self: stretch; padding-inline: 16px; white-space: normal; text-align: center; }
+  .pagamento__planos { margin-top: 36px; grid-template-columns: minmax(0, 1fr); }
   .regras__colunas { grid-template-columns: 1fr; gap: 32px; }
   .duvidas__grade { grid-template-columns: 1fr; }
   .duvidas__fotos { order: -1; }

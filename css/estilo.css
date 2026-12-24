@@ -181,8 +181,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 .plano--destaque { background: var(--gelo); border-color: var(--verde); }
 .plano__preco { margin-top: 18px; color: var(--tinta-2); font-size: var(--t-menor); }
 .plano__preco span { display: block; font-family: var(--f-titulo); font-weight: 700; font-size: var(--t-h2); line-height: 1.05; letter-spacing: -0.03em; color: var(--tinta); font-variant-numeric: tabular-nums; margin-bottom: 4px; }
-.plano__mensal { margin-top: 14px; font-size: 1.25rem; }
-.plano__mensal strong { font-family: var(--f-titulo); white-space: nowrap; }
+.plano__apoio { margin-top: 12px; max-width: 40em; }
+.plano__apoio strong { white-space: nowrap; }
 .plano ul { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 32px; }
 .plano li { position: relative; padding-left: 26px; }
 .plano li::before { content: ""; position: absolute; left: 2px; top: .5em; width: 12px; height: 14px; background: var(--verde); border-radius: 6px 6px 1px 1px; }

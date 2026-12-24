@@ -29,6 +29,14 @@
     partes.forEach(function (el) { obs.observe(el); });
   }
 
+  // Planos: o botão abre e fecha a box para quem usa toque ou teclado (o mouse abre pelo CSS)
+  Array.prototype.forEach.call(document.querySelectorAll('.plano__abrir'), function (botao) {
+    botao.addEventListener('click', function () {
+      var aberto = botao.closest('.plano').classList.toggle('aberto');
+      botao.setAttribute('aria-expanded', String(aberto));
+    });
+  });
+
   // Prévia do topo do site: textos de cada área e dados de cada profissão
   var areas = {
     saude: {

@@ -280,7 +280,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
   .topo__barra { gap: 20px; }
   .topo__nav { gap: 18px; }
   .abertura__grade { grid-template-columns: 1fr; padding-top: 32px; gap: 40px; }
-  .abertura__foto { order: -1; }
   .abertura__foto img { aspect-ratio: 16 / 9; max-height: none; border-radius: 360px 360px var(--raio) var(--raio); object-position: 50% 60%; }
   .abertura__texto h1 { max-width: 20em; }
   .linha { grid-template-columns: 1fr; gap: 32px; }

@@ -159,10 +159,13 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 .celular { justify-self: center; width: min(100%, 340px); background: var(--tinta); border-radius: 40px; padding: 14px; }
 .celular__tela { background: #fff; border-radius: 28px; padding: 22px 22px 26px; min-height: 560px; display: flex; flex-direction: column; }
 .celular__topo { display: flex; align-items: center; gap: 8px; font-family: var(--f-titulo); font-weight: 700; font-size: 1rem; padding: 10px 12px; margin: -6px -8px 24px; background: var(--gelo); border-radius: 12px; }
+.celular__topo span { min-width: 0; overflow-wrap: anywhere; }
+.celular__topo svg { flex: none; }
 .celular__prof { font-size: 1rem; color: var(--tinta-2); }
 .celular__nome { font-family: var(--f-titulo); font-weight: 700; font-size: 1.5rem; line-height: 1.15; letter-spacing: -0.02em; margin-top: 6px; overflow-wrap: anywhere; }
 .celular__registro { margin-top: 10px; display: inline-block; align-self: flex-start; background: var(--agua); padding: 4px 10px; border-radius: 6px; font-size: 1rem; font-weight: 600; }
-.celular__local { margin-top: 14px; font-size: 1rem; color: var(--tinta-2); line-height: 1.45; }
+.celular__registro[hidden] { display: none; }
+.celular__local { margin-top: 14px; font-size: 1rem; color: var(--tinta-2); line-height: 1.45; overflow-wrap: anywhere; }
 .celular__botao { margin-top: 22px; display: flex; align-items: center; justify-content: center; gap: 8px; background: var(--verde-texto); color: #fff; font-family: var(--f-titulo); font-weight: 700; font-size: 1rem; border-radius: 999px; min-height: 48px; }
 .celular__msg { margin-top: 22px; background: #E7F8EC; border-radius: 14px 14px 14px 4px; padding: 12px 14px; }
 .celular__msg span { display: block; font-size: .875rem; color: #2F5E3C; font-weight: 600; }
@@ -280,7 +283,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
   .topo__barra { gap: 20px; }
   .topo__nav { gap: 18px; }
   .abertura__grade { grid-template-columns: 1fr; padding-top: 32px; gap: 40px; }
-  .abertura__foto { order: -1; }
   .abertura__foto img { aspect-ratio: 16 / 9; max-height: none; border-radius: 360px 360px var(--raio) var(--raio); object-position: 50% 60%; }
   .abertura__texto h1 { max-width: 20em; }
   .linha { grid-template-columns: 1fr; gap: 32px; }
@@ -314,7 +316,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
   .exemplo--inverso .exemplo__fotos { order: 0; }
   .exemplo__tela { width: 40%; right: 12px; border-width: 6px; border-radius: 16px; font-size: .8125rem; padding: 8px; }
   .exemplo--inverso .exemplo__tela { left: 12px; }
-  .prova__grade { grid-template-columns: 1fr; }
+  .prova__grade { grid-template-columns: minmax(0, 1fr); }
   .celular__tela { min-height: 0; }
   .planos__lado { display: block; }
   .planos__foto { margin-top: 28px; aspect-ratio: 16 / 10; }
@@ -325,8 +327,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
   .duvidas__fotos { order: -1; }
   .acordeao summary { padding: 18px 18px; }
   .acordeao details p { padding: 0 18px 20px; }
-  .contato__grade { grid-template-columns: 1fr; }
-  .contato .botao--grande { width: 100%; }
+  .contato__grade { grid-template-columns: minmax(0, 1fr); }
+  .contato .botao--grande { width: 100%; padding-inline: 20px; }
   .contato__foto img { aspect-ratio: 4 / 3; border-radius: 160px 160px var(--raio) var(--raio); }
   .rodape { padding-bottom: calc(104px + env(safe-area-inset-bottom)); }
 }

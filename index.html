@@ -146,9 +146,9 @@
     <div class="moldura prova__grade">
       <div class="prova__texto">
         <h2 id="t-prova" class="surge">Veja o topo do seu site</h2>
-        <p class="surge">Escreva seu nome e escolha a profissão. O cabeçalho ao lado já mostra o registro do conselho no lugar certo e a mensagem que o paciente envia ao tocar no WhatsApp.</p>
+        <p class="surge" id="prova-apoio">Escreva seu nome e escolha a profissão. O cabeçalho ao lado já mostra o registro do conselho no lugar certo e a mensagem que o paciente envia ao tocar no WhatsApp.</p>
         <form class="prova__form surge" id="prova-form" onsubmit="return false">
-          <label>Seu nome, como aparece para o paciente
+          <label><span id="r-nome">Seu nome, como aparece para o paciente</span>
             <input id="p-nome" name="nome" type="text" value="Dra. Marina Alves" maxlength="40" autocomplete="name">
           </label>
           <label>Profissão
@@ -159,10 +159,15 @@
               <option value="nutri">Nutricionista</option>
               <option value="biomed">Biomédica ou biomédico esteta</option>
               <option value="estet">Esteticista</option>
+              <option value="ar">Técnico de ar-condicionado</option>
+              <option value="eletr">Eletricista</option>
             </select>
           </label>
-          <label>Bairro do consultório
+          <label><span id="r-bairro">Bairro do consultório</span>
             <input id="p-bairro" name="bairro" type="text" value="Cambuí" maxlength="30">
+          </label>
+          <label>Cidade
+            <input id="p-cidade" name="cidade" type="text" value="Campinas-SP" maxlength="40">
           </label>
         </form>
       </div>
@@ -175,10 +180,10 @@
           </div>
           <p class="celular__prof" id="v-prof">Fisioterapeuta · Pilates clínico</p>
           <p class="celular__nome" id="v-nome">Dra. Marina Alves</p>
-          <p class="celular__registro" id="v-reg">CREFITO-3 000000-F</p>
+          <p class="celular__registro" id="v-reg">CREFITO 000000-F</p>
           <p class="celular__local" id="v-local">Cambuí, Campinas-SP · seg. a sex., 8h às 19h</p>
           <span class="celular__botao">
-            <svg width="16" height="16" aria-hidden="true"><use href="#whats"/></svg> Agendar pelo WhatsApp
+            <svg width="16" height="16" aria-hidden="true"><use href="#whats"/></svg> <span id="v-acao">Agendar pelo WhatsApp</span>
           </span>
           <div class="celular__msg">
             <span>Mensagem que chega para você</span>

@@ -199,6 +199,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 .pagamento__apoio { margin-top: 20px; max-width: 38em; }
 .pagamento__planos { margin-top: 48px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
 .pagamento .plano h2 { font-size: var(--t-h3); }
+.pagamento__titulo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+.pagamento__selo { margin-block: -6px; padding: 4px 14px; border-radius: 999px; background: #9A5530; color: #fff; font-family: var(--f-titulo); font-weight: 700; font-size: 1rem; white-space: nowrap; }
 .pagamento__aviso { margin-top: auto; padding-top: 28px; font-weight: 600; }
 .pagamento .plano .botao { margin-top: 12px; align-self: stretch; white-space: normal; }
 .pagamento__seguro { margin-top: 24px; color: var(--tinta-2); }

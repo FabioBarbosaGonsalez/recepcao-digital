@@ -107,7 +107,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 .abertura__texto h1 { max-width: 14.5em; letter-spacing: -0.035em; }
 .abertura__apoio { margin-top: 28px; font-size: 1.25rem; line-height: 1.6; max-width: 34em; }
 .acoes { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 40px; }
-.abertura__preco { margin-top: 32px; color: var(--tinta-2); font-size: var(--t-menor); max-width: 36em; }
 .abertura__foto { margin: 0; }
 .abertura__foto img { width: 100%; max-height: calc(100svh - 220px); aspect-ratio: 3 / 4; object-fit: cover; border-radius: var(--arco); }
 

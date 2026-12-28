@@ -176,10 +176,12 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 .celular__regra { margin-top: auto; padding-top: 22px; font-size: .875rem; color: var(--tinta-2); line-height: 1.45; }
 
 /* Planos */
-.planos__grade { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr); gap: clamp(40px, 6vw, 96px); align-items: start; }
-.planos__lado > p { margin-top: 20px; color: var(--tinta-2); }
-.planos__foto { margin-top: 40px; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--arco); }
-.planos__lista { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; }
+.planos__cabeca > p { margin-top: 20px; color: var(--tinta-2); }
+.planos__grade { margin-top: clamp(40px, 4vw, 56px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr); gap: clamp(32px, 4vw, 64px); }
+/* Altura vem das boxes: a foto só preenche a linha, e o topo e a base ficam alinhados */
+.planos__foto { width: 100%; height: 0; min-height: 100%; object-fit: cover; object-position: 50% 70%; border-radius: var(--arco); }
+.planos__condicoes { list-style: none; margin: 32px 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 32px; font-size: var(--t-menor); color: var(--tinta-2); }
+.planos__condicoes li { position: relative; padding-left: 26px; }
 .plano { position: relative; display: flex; flex-direction: column; padding: clamp(28px, 3vw, 40px); border-radius: var(--raio); background: var(--gelo); border: 2px solid var(--verde); }
 .plano__selo { position: absolute; top: 0; right: 20px; transform: translateY(-50%); padding: 6px 16px; border-radius: 999px; background: #9A5530; color: #fff; font-family: var(--f-titulo); font-weight: 700; font-size: 1rem; line-height: 1.4; white-space: nowrap; }
 .planos__boxes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; align-items: start; }
@@ -189,7 +191,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 .plano__apoio strong { white-space: nowrap; }
 .plano ul { list-style: none; margin: 24px 0 0; padding: 0; display: grid; gap: 12px; }
 .plano li { position: relative; padding-left: 26px; }
-.plano li::before { content: ""; position: absolute; left: 2px; top: .5em; width: 12px; height: 14px; background: var(--verde); border-radius: 6px 6px 1px 1px; }
+.plano li::before, .planos__condicoes li::before { content: ""; position: absolute; left: 2px; top: .5em; width: 12px; height: 14px; background: var(--verde); border-radius: 6px 6px 1px 1px; }
 .plano__regra { margin-top: 24px; padding-top: 0; font-weight: 600; }
 .plano .botao { margin-top: 24px; align-self: flex-start; }
 /* Box compacta: expande com o mouse, o toque ou o teclado. Sem JavaScript, fica sempre aberta. */
@@ -220,7 +222,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
   .plano__mais > div > :last-child { padding-bottom: 28px; }
   .plano--expande:hover, .plano--expande.aberto { z-index: 2; border-radius: var(--raio) var(--raio) 0 0; }
 }
-.planos__nota { margin-top: 8px; color: var(--tinta-2); max-width: 46em; }
 
 /* Página de pagamento */
 .pagamento { padding-block: calc(76px + clamp(48px, 6vw, 88px)) var(--secao); }
@@ -336,9 +337,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
   .linha__marco { grid-row: 1 / span 3; }
   .linha__quando { margin-top: 2px; }
   .planos__grade { grid-template-columns: minmax(0, 1fr); }
-  .planos__lado { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); column-gap: 40px; align-items: start; }
-  .planos__lado h2, .planos__lado > p { grid-column: 1; }
-  .planos__foto { grid-column: 2; grid-row: 1 / span 2; margin-top: 0; aspect-ratio: 4 / 3; border-radius: var(--raio); }
+  .planos__foto { height: auto; min-height: 0; aspect-ratio: 21 / 9; border-radius: var(--raio); }
 }
 
 /* Celular */
@@ -362,8 +361,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
   .exemplo--inverso .exemplo__tela { left: 12px; }
   .prova__grade { grid-template-columns: minmax(0, 1fr); }
   .celular__tela { min-height: 0; }
-  .planos__lado { display: block; }
-  .planos__foto { margin-top: 28px; aspect-ratio: 16 / 10; }
+  .planos__foto { aspect-ratio: 16 / 10; }
+  .planos__condicoes { flex-direction: column; }
   .planos__boxes, .pagamento__planos { grid-template-columns: minmax(0, 1fr); gap: 36px; }
   .plano .botao { align-self: stretch; padding-inline: 16px; white-space: normal; text-align: center; }
   .pagamento__planos { margin-top: 36px; }
